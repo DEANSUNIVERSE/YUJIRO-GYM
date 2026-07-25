@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YUJIRO HANMA | Elite Fitness & Strength Club</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="navbar">
+            <a href="#" class="logo"><i class="fa-solid fa-dumbbell"></i> YUJIRO<span>GYM</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Specialties</a></li>
+                <li><a href="#trainers">Coaches</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#calculator">BMI Calc</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="#contact" class="start-btn">Join Club</a>
+                <div class="menu-btn" id="menuBtn" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+   <!-- HERO SECTION WITH VIDEO BACKGROUND & CUSTOM CONTROLS -->
+<section class="hero" id="hero">
+    <!-- Single Background Video Tag -->
+    <video id="heroVideo" autoplay loop muted playsinline class="hero-video">
+        <source src="YUJIROGYM.mp4" type="video/mp4">
+        Your browser does not support video background.
+    </video>
+
+    <!-- Custom Video Controls (Play/Pause & Mute) -->
+    <div class="video-controls-bar">
+        <button id="playPauseBtn" onclick="togglePlayPause()" title="Play/Pause">
+            <i class="fa-solid fa-pause"></i>
+        </button>
+        <button id="muteBtn" onclick="toggleMute()" title="Mute/Unmute">
+            <i class="fa-solid fa-volume-xmark"></i>
+        </button>
+    </div>
+
+    <!-- Dark Gradient Overlay for Readability -->
+    <div class="hero-overlay"></div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+        <span class="hero-tag"><i class="fa-solid fa-bolt"></i> NO LIMITS • NO EXCUSES</span>
+        <h1>TRANSFORM YOUR <span>LIMITS</span> INTO POWER</h1>
+        <p>Step into the ultimate arena for bodybuilding, functional power, and total body transformation. State-of-the-art gear and elite personal guidance await.</p>
+        <div class="hero-buttons">
+            <a href="#pricing" class="primary-btn">Get $60/mo Pass</a>
+            <a href="#calculator" class="secondary-btn">Check Fitness Score</a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <h2>500+</h2>
+                <p>PRO MEMBERS</p>
+            </div>
+            <div class="stat-item">
+                <h2>24/7</h2>
+                <p>CLUB ACCESS</p>
+            </div>
+            <div class="stat-item">
+                <h2>100%</h2>
+                <p>RESULTS GUARANTEE</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+   
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="about-grid">
+            <div class="about-img">
+                <img src="https://wallpaperaccess.com/full/1515164.jpg" alt="Gym Training">
+                <div class="img-badge">
+                    <h3>10+</h3>
+                    <p>Years of Dominance</p>
+                </div>
+            </div>
+            <div class="about-text">
+                <h4>THE IRON PULSE LEGACY</h4>
+                <h2>WE ARE NOT A GYM. WE ARE A <span>MOVEMENT</span>.</h2>
+                <p>Designed for athletes, powerlifters, and everyday fitness warriors. We blend heavy-duty classic iron with modern high-tech performance tracking.</p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-trophy"></i>
+                        <div>
+                            <h3>Certified Elite Coaches</h3>
+                            <p>1-on-1 personalized guidance for faster muscle growth and fat loss.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-gears"></i>
+                        <div>
+                            <h3>Top-Tier Hammer Strength Gear</h3>
+                            <p>Calibrated plates, competition squat racks, and dumbells up to 120 lbs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIALTIES -->
+    <section class="services" id="services">
+        <h4 class="sub-title">WHAT WE OFFER</h4>
+        <h2 class="section-title">TRAIN LIKE A <span>CHAMPION</span></h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-dumbbell"></i></div>
+                <h3>Heavy Strength Zone</h3>
+                <p>Olympic lifting platforms, deadlift jacks, and custom power cages engineered for maximum overload.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-heart-pulse"></i></div>
+                <h3>High-Octane HIIT</h3>
+                <p>Burn up to 800 calories per session with assault bikes, rowing ergometers, and kettlebell circuits.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-apple-whole"></i></div>
+                <h3>Precision Nutrition</h3>
+                <p>Customized macro plans and body composition analysis tailored to your specific metabolic rate.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- COACHES / TRAINERS -->
+    <section class="trainers" id="trainers">
+        <h4 class="sub-title">MEET THE TEAM</h4>
+        <h2 class="section-title">MASTER <span>TRAINERS</span></h2>
+        <div class="trainers-grid">
+            <div class="trainer-card">
+                <img src="https://wallpaperaccess.com/full/5283106.jpg" alt="Trainer">
+                <div class="trainer-info">
+                    <h3>TANJIRO KAMADO</h3>
+                    <p>Head Strength Coach</p>
+                </div>
+            </div>
+            <div class="trainer-card">
+                <img src="https://wallpaperaccess.com/full/2010271.jpg" alt="Trainer">
+                <div class="trainer-info">
+                    <h3>YUJIRO HANMA</h3>
+                    <p>HIIT & Physique Specialist</p>
+                </div>
+            </div>
+            <div class="trainer-card">
+                <img src="https://wallpaperaccess.com/full/6014702.png" alt="Trainer">
+                <div class="trainer-info">
+                    <h3>Tsunade Senju</h3>
+                    <p>Bodybuilding & Nutrition Coach</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION ($60/MO) -->
+    <section class="pricing" id="pricing">
+        <h4 class="sub-title">SIMPLE PRICING</h4>
+        <h2 class="section-title">UNLOCK YOUR <span>PASS</span></h2>
+        <div class="pricing-grid">
+            <div class="price-card popular">
+                <div class="badge">BEST VALUE</div>
+                <h3>PRO ALL-ACCESS PASS</h3>
+                <div class="price">$60 <span>/ month</span></div>
+                <ul class="price-features">
+                    <li><i class="fa-solid fa-circle-check"></i> 24/7 Unlimited Access to All Facilities</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Full Access to Heavy Iron & Cardio Arenas</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Free Body Fat & BMI Diagnostic</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Locker Room, Hot Sauna & Cryo Lounge</li>
+                    <li><i class="fa-solid fa-circle-check"></i> 1 Free Personal Training Intro Session</li>
+                </ul>
+                <a href="#contact" class="buy-btn">CLAIM $60/MO MEMBERSHIP</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI CALCULATOR -->
+    <section class="calculator" id="calculator">
+        <h4 class="sub-title">METABOLIC METRICS</h4>
+        <h2 class="section-title">CHECK YOUR <span>BMI SCORE</span></h2>
+        <div class="calc-box">
+            <div class="input-group">
+                <input type="number" id="calcWeight" placeholder="Weight (kg)" min="30" max="250">
+                <input type="number" id="calcHeight" placeholder="Height (cm)" min="100" max="230">
+            </div>
+            <button onclick="calculateBMI()" class="calc-btn">CALCULATE FITNESS METRIC</button>
+            <div id="bmiResult" class="calc-result">Enter your details above to calculate.</div>
+        </div>
+    </section>
+
+    <!-- CONTACT / WEB3FORMS SECTION (WORKING AS IS) -->
+    <section class="contact" id="contact">
+        <h4 class="sub-title">GET STARTED</h4>
+        <h2 class="section-title">JOIN THE <span>HANMA CLUB</span></h2>
+        
+        <div class="contact-container">
+
+           <!-- ######fORM SECTION$$$$$$  -->
+            <form id="gymForm">
+                <input type="hidden" name="access_key" value="a07b3cfd-5aa1-421c-8665-05927ae26b0d">
+                <input type="hidden" name="subject" value="New Gym Registration Lead ($60/mo)">
+
+                <div class="form-group">
+                    <input type="text" id="username" name="name" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" rows="4" placeholder="Your Fitness Goals or Questions..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">REGISTER FOR $60/MO MEMBERSHIP 🚀</button>
+                
+                <!-- Python/C++ Localhost Diagnostic Button -->
+                <button type="button" onclick="triggerBackend()" class="secondary-btn-full mt-10">Run C++ & Python Diagnostics</button>
+            </form>
+
+            <div id="terminal-out" class="terminal-box">> Terminal ready. Fill form or trigger diagnostics...</div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+        <a href="#" class="logo"><i class="fa-solid fa-dumbbell"></i> YUJIRO<span>HANMA</span></a>
+        <p>&copy; 2026 YUJIRO HANMA GYM. All rights reserved | Powered by DEAN'S UNIVERSE</p>
+        
+        <div class="socials">
+            <!-- Instagram -->
+            <a href="https://instagram.com/eren_jeahger" target="_blank" title="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            
+            <!-- YouTube -->
+            <a href="https://youtube.com/@deans_universe" target="_blank" title="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+           
+            <!-- WhatsApp Direct Chat -->
+            <a href="https://wa.me/919876543210?text=Hai%20Paaji!%20Yujiro%20Hanma%20Gym%20Join%20Karna%20Hai" target="_blank" title="WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <!-- Telegram -->
+            <a href="https://t.me/deansuniverse" target="_blank" title="Telegram">
+                <i class="fa-brands fa-telegram"></i>
+            </a>
+
+            <!-- Facebook -->
+            <a href="https://facebook.com" target="_blank" title="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <!-- Direct Gmail Email -->
+            <a href="mailto:epicgameglider@gmail.com" title="Email Us">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
